@@ -1,0 +1,48 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{cite}
+
+\title{A Sample Research Paper}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This is a sample paper used to demonstrate the research writing web platform.
+Select any paragraph in the editor, then use the AI panel to search recent
+literature and generate a Related Work section, or extend sections such as the
+system model and experiments.
+\end{abstract}
+
+\section{Introduction}
+Recent years have witnessed rapid progress in this research area.
+However, several challenges remain open, including efficiency, robustness,
+and scalability. In this paper, we propose a novel approach that addresses
+these challenges. Our main contributions are threefold: we formulate the
+problem, design an effective method, and validate it with extensive
+experiments.
+
+\input{sections/related_work}
+
+\section{System Model}
+We consider a system consisting of $N$ nodes. Let $x_i \in \mathbb{R}^d$
+denote the local data feature of node $i$. The global objective is
+\begin{equation}
+  \min_{w} \; F(w) = \frac{1}{N}\sum_{i=1}^{N} f_i(w),
+\end{equation}
+where $f_i(w)$ is the local loss function at node $i$.
+
+\section{Conclusion}
+We presented a sample paper skeleton. Replace the content with your own work.
+
+\bibliographystyle{ieeetr}
+\bibliography{references}
+
+\end{document}
